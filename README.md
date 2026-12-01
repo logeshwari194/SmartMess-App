@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # smartmess_app
 
 A new Flutter project.
@@ -19,3 +20,32 @@ samples, guidance on mobile development, and a full API reference.
 =======
 # SmartMess-App
 >>>>>>> 239920c8f8da6f47169718b2ad8435555b32cef0
+=======
+# SmartMess-App
+SmartMess is a Flutter-based Smart Mess Management Application designed to simplify hostel mess activities.
+
+## Features
+
+- Student Dashboard
+- Admin Dashboard
+- Kitchen Dashboard
+- Attendance Management
+- Weekly Menu
+- Notifications
+- Student Profile
+
+## Technologies Used
+
+- Flutter
+- Dart
+
+## Getting Started
+
+1. Clone this repository.
+2. Run `flutter pub get`.
+3. Run `flutter run`.
+
+## Developer
+
+Logeshwari S
+>>>>>>> 03291df6e3ba79fab771cc0dccfb0b75d75aa981
