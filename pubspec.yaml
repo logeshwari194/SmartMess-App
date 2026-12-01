@@ -1,0 +1,31 @@
+name: smartmess_app
+description: A new Flutter project
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.2
+  fl_chart: ^0.68.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/admin.png
+    - assets/student.png
+    - assets/kitchen.png
+    - assets/food.png
+    - assets/notice.png
+    - assets/notification.png
