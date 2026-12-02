@@ -1,51 +1,52 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-# smartmess_app
+# 🍽️ SmartMess App
+A Smart Hostel Mess Management Application**
 
-A new Flutter project.
+SmartMess App is a user-friendly hostel mess management application designed to simplify and digitalize daily mess operations. It provides separate modules for Students, Admin, and Kitchen staff to manage mess activities efficiently.
 
-## Getting Started
+ 🚀 Features
+ 👨‍🎓 Student Module
+- Student Login
+- View Mess Details
+- Food Attendance Management
+- View Daily Meal Information
 
-This project is a starting point for a Flutter application.
+ 🛠️ Admin Module
+- Admin Login
+- Manage Student Details
+- Monitor Mess Activities
+- Manage Food and Meal Details
 
-A few resources to get you started if this is your first Flutter project:
+ 👩‍🍳 Kitchen Module
+- Kitchen Staff Login
+- View Daily Food Details
+- Manage Meal Preparation Information
+- Monitor Food Attendance
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# SmartMess-App
->>>>>>> 239920c8f8da6f47169718b2ad8435555b32cef0
-=======
-# SmartMess-App
-SmartMess is a Flutter-based Smart Mess Management Application designed to simplify hostel mess activities.
-
-## Features
-
-- Student Dashboard
-- Admin Dashboard
-- Kitchen Dashboard
-- Attendance Management
-- Weekly Menu
-- Notifications
-- Student Profile
-
-## Technologies Used
-
+🧰 Technologies Used
 - Flutter
 - Dart
+- Firebase (if integrated)
 
-## Getting Started
+📱 Application Modules
+1. Student
+2. Admin
+3. Kitchen
 
-1. Clone this repository.
-2. Run `flutter pub get`.
-3. Run `flutter run`.
+🎯 Project Objective
+The main objective of SmartMess App is to reduce manual work in hostel mess management, improve communication between students and staff, and make daily mess operations easier and more organized.
 
-## Developer
+💡 Future Enhancements
+- Online Food Booking
+- Digital Mess Fee Payment
+- QR Code-Based Attendance
+- Food Feedback and Rating
+- Monthly Attendance Reports
 
+👩‍💻 Developer
 Logeshwari S
->>>>>>> 03291df6e3ba79fab771cc0dccfb0b75d75aa981
+B.Tech Information Technology
+
+GitHub: [@logeshwaris19](https://github.com/logeshwaris19)
+
+
+⭐ If you find this project useful, feel free to explore the repository!
